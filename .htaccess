@@ -1,0 +1,9 @@
+
+Options -Indexes
+RewriteEngine On
+
+# Izinkan akses eksplisit ke public/
+RewriteRule ^public(/.*)?$ - [L]
+
+# Semua request lainnya menuju index.php
+RewriteRule ^ index.php [L,QSA]
